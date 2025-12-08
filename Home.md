@@ -1,6 +1,5 @@
-Welcome to the snowflake-build-2025 wiki!
-Insurance Claims Intelligence Agent  
-One Agent. Full Claim in Seconds.
+Snowflake Insurance Claims Intelligence Agent  
+One Agent. Full Claim in Seconds
 
 A real-time, self-service claims assistant built 100% inside Snowflake using:
 - Cortex Analyst (Semantic Model)
@@ -9,22 +8,40 @@ A real-time, self-service claims assistant built 100% inside Snowflake using:
 
 No external RAG. No data movement. No ETL
 
-Problem
-- Structured data (claim amount, premium, reserve) → in Snowflake
-- Real story (doctor notes, police report, surveyor findings) → trapped in 4 .txt files
-- Result: 60–70% automation + 30–40% manual work → IT dependency → frustrated customers
 
-Solution
-One chatbot that reads both numbers and actual report text instantly.
 
-Key Features
-- Works for 4 claim types: Auto, Health, Property, Life
-- Reads 4 real .txt reports: police_report, medical_report, property_assessment, adjuster_notes
-- Serves 6 stakeholders: Adjuster, Manager, SIU, Actuary, Claimant, Customer Service
+1. The Problem & Solution (What / Why / How)
 
-Quick Links
-- [End-to-End Flow Diagram](End-to-End-Flow)
-- [Data Model (ER Diagram)](Data-Model)
-- [Live Demo Prompts](Demo-Prompts)
-- [Setup Guide (SQL Scripts)](Setup-Guide)
+![What Why How – Claim Assistant](https://raw.githubusercontent.com/rahulsahay123/snowflake-build-2025/main/images/Image_What_Why_How.png)
+
+
+2. End-to-End Claims Flow (4 Claim Types → 4 Real Reports → 1 Agent)
+
+![End-to-End Flow Diagram](https://raw.githubusercontent.com/rahulsahay123/snowflake-build-2025/main/images/Image_UseCase Flow.png)
+
+Auto, Health, Property, Life → police_report.txt, medical_report.txt, property_assessment.txt, adjuster_notes.txt → One unified view
+
+
+
+3. Who Benefits? (6 Key Stakeholders)
+
+![Key Stakeholders](https://raw.githubusercontent.com/rahulsahay123/snowflake-build-2025/main/images/Image_KeyStakeholder.png)
+
+All 6 roles get instant, accurate answers — from the same agent.
+
+
+4. Live Demo Prompts (Copy-Paste Ready)
+
+![Sample Prompts for Every Stakeholder](https://raw.githubusercontent.com/rahulsahay123/snowflake-build-2025/main/images/Image_SamplePrompts.png)
+
+These 8 prompts work today on your real data and real .txt files.
+
+### Quick Links
+- [Data Model (Star Schema)](Data-Model)
+- [Setup Guide (5-Minute Setup)](Setup-Guide)
+- [Sample Files – Unstructured .txt Reports](Sample-Files)
 - [Architecture & Why It Works](Architecture)
+
+Built & Tested: December 2025  
+Author: Rahul Sahay  
+Repo: https://github.com/rahulsahay123/snowflake-build-2025
