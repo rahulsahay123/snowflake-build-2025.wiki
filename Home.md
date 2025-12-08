@@ -44,7 +44,7 @@ These 8 prompts work **today** on your real data and real .txt files.
 - [Data Model (Star Schema)](Data-Model)
 - [Setup Guide (5-Minute Setup)](Setup-Guide)
 - [Sample Files – Unstructured .txt Reports](Sample-Files)
-- [[Yaml File : insurance_claims_semantic_model](url))
+- [[Yaml File : insurance_claims_semantic_model](https://github.com/rahulsahay123/snowflake-build-2025/wiki/Yaml-File-:-insurance_claims_semantic_model))
 
 **Built & Tested**: December 2025  
 **Author**: Rahul Sahay  
