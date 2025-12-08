@@ -28,7 +28,7 @@ A real-time, self-service claims assistant built 100% inside Snowflake using:
 
 ![Key Stakeholders](https://raw.githubusercontent.com/rahulsahay123/snowflake-build-2025/main/SampleFiles-Unstructured/Image/Image_KeyStakeholder.png)
 
-All 6 roles get instant, accurate answers — from the same agent.
+All roles get instant, accurate answers — from the same agent.
 
 ---
 
